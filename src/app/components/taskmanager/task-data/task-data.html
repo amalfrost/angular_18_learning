@@ -1,0 +1,17 @@
+<div class="container">
+    <h2>Add the tasks</h2>
+    <form [formGroup]="taskForm" (ngSubmit)="onSubmit()">
+        <div>
+            <label for="task">Task</label>
+            <textarea formControlName="task" id="task"></textarea>
+        </div>
+        <div>
+            <select formControlName="todo">
+                <option value="Todo">Todo</option>
+                <option value="InProgress">InProgress</option>
+                <option value="Completed">Completed</option>
+            </select>
+        </div>
+        <button class="btn btn-success p-2" type="submit">Add Task</button>
+    </form>
+</div>

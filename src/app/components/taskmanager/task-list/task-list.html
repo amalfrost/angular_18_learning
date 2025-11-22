@@ -1,0 +1,8 @@
+<div>
+    {{heading()}}
+</div>
+<div>
+    @for(item of tasks();track $index){
+    <p>{{item.todo}}</p>
+    }
+</div>

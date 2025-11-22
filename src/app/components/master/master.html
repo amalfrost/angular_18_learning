@@ -1,0 +1,20 @@
+<div class="row">
+    <div class="col-12 text-center ">
+        <div class="btn-group" role="group" aria-label="Basic example">
+            <button type="button" [ngClass]="selectedValue === 'role' ? 'btn-success': 'btn-primary' "
+                (click)="handleClick('role')" class="btn ">Roles</button>
+            <button type="button" [ngClass]="selectedValue === 'designation' ? 'btn-success': 'btn-primary' "
+                (click)="handleClick('designation')" class="btn ">Designation</button>
+        </div>
+    </div>
+</div>
+<div class="row">
+    <div class="col-12 text-center " *ngIf="selectedValue === 'role'">
+
+        <app-roles></app-roles>
+    </div>
+    <div class="col-12 text-center " *ngIf="selectedValue === 'designation'">
+
+        <app-designation></app-designation>
+    </div>
+</div>

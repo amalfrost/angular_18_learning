@@ -1,0 +1,8 @@
+.taskmanager {
+    margin-top: 10px;
+    height: 85dvh;
+}
+
+.tasks {
+    border-right: 1px solid gray;
+}
